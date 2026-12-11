@@ -15,7 +15,7 @@
 <meta property="og:title" content="Nut-O-Holic | Nature's Finest Habit.">
 <meta property="og:description" content="Carefully selected nuts, dry fruits, seeds and dried berries, thoughtfully packed and made to be shared.">
 <meta property="og:url" content="https://thenutoholic.com/">
-<meta property="og:image" content="https://thenutoholic.com/walnut.jpg">
+<meta property="og:image" content="https://thenutoholic.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Nut-O-Holic","url":"https://thenutoholic.com/","logo":"https://thenutoholic.com/apple-touch-icon.png","email":"nutoholic20@gmail.com","slogan":"Nature's Finest Habit.","sameAs":["https://www.instagram.com/nutoholic.in/"]}
@@ -84,24 +84,18 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
 .hero .lead{font-size:19px;color:var(--muted);max-width:31em;margin-bottom:34px}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .hero .note{margin-top:22px;font-size:14.5px;color:var(--muted)}
-.hero-art{position:relative;height:560px}
-.sun{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 50% 40%,#f3d7b6,#ecc79e 60%,rgba(236,199,158,0) 71%);right:10px;top:10px}
-.arch{border-radius:999px 999px 26px 26px;overflow:hidden;position:absolute;box-shadow:0 30px 60px -30px rgba(80,40,20,.45);background:var(--g,#a2643f)}
-.arch img{width:100%;height:100%;object-fit:cover}
-.arch.a1{width:300px;height:430px;left:8%;top:40px;z-index:2;border:8px solid var(--paper)}
-.arch.a2{width:230px;height:330px;right:2%;top:200px;z-index:1;border:8px solid var(--paper)}
-.chip{position:absolute;z-index:3;background:var(--paper);border-radius:999px;padding:8px 16px 8px 10px;font:600 14px Jost,sans-serif;display:flex;align-items:center;gap:8px;box-shadow:0 10px 24px -12px rgba(80,40,20,.4)}
-.chip i{width:14px;height:14px;border-radius:50%;background:var(--c)}
-.chip.c1{left:2%;top:420px;--c:#a2643f}.chip.c2{right:6%;top:150px;--c:#f09c44}
-@media (max-width:960px){.hero .wrap{grid-template-columns:1fr}.hero-art{height:470px;max-width:520px;margin:0 auto;width:100%}.arch.a1{width:240px;height:350px;left:4%}.arch.a2{width:190px;height:270px;top:170px}.sun{width:330px;height:330px}.chip.c1{top:360px}}
-@media (max-width:480px){.hero{padding:40px 0 64px}.hero-art{height:400px}.arch.a1{width:200px;height:290px}.arch.a2{width:160px;height:230px;top:140px}.chip.c1{top:300px}}
+.hero-art{position:relative;display:flex;justify-content:center}
+.frame{width:min(100%,460px);aspect-ratio:640/760;border-radius:999px 999px 30px 30px;overflow:hidden;border:10px solid var(--paper);box-shadow:0 40px 70px -34px rgba(80,40,20,.5)}
+.frame img{width:100%;height:100%;display:block}
+@media (max-width:960px){.hero .wrap{grid-template-columns:1fr}.frame{width:min(100%,380px)}}
+@media (max-width:480px){.hero{padding:40px 0 64px}}
 </style>
 <section class="hero">
   <div class="wrap">
     <div>
       <div class="eyebrow">Nuts · Dry fruits · Seeds · Dried berries</div>
       <h1>Nature's <em>Finest</em> Habit.</h1>
-      <p class="lead">Carefully selected nuts, dry fruits, seeds and dried berries, thoughtfully packed and made to be shared. Start with our Walnut and Almond, with more of the range on the way.</p>
+      <p class="lead">Carefully selected nuts, dry fruits, seeds and dried berries, thoughtfully packed and made to be shared. Walnut and Almond are here, with the rest of the range on its way.</p>
       <div class="ctas">
         <a class="btn btn-tc" href="#range">Explore the range</a>
         <a class="btn btn-line" href="#order">How to order</a>
@@ -109,11 +103,7 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
       <p class="note">Online store coming soon. Until then, order directly on WhatsApp.</p>
     </div>
     <div class="hero-art">
-      <div class="sun" aria-hidden="true"></div>
-      <div class="arch a1" style="--g:#a2643f"><img src="walnut.jpg" alt="Halved walnut shell with walnut kernels" width="800" height="1161" fetchpriority="high"></div>
-      <div class="arch a2" style="--g:#f09c44"><img src="almond.jpg" alt="Pile of whole almonds with one cracked open" width="800" height="1200"></div>
-      <span class="chip c1"><i></i>Walnut</span>
-      <span class="chip c2"><i></i>Almond</span>
+      <div class="frame"><img src="hero-mix.svg" alt="Illustration of a terracotta bowl heaped with almonds, cashews, walnuts, pistachios, raisins, cranberries and pumpkin seeds" width="640" height="760" fetchpriority="high"></div>
     </div>
   </div>
 </section>
@@ -126,13 +116,12 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 22px}
 .card{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
 .card[hidden]{display:none}
-.win{aspect-ratio:3/3.9;border-radius:999px 999px 20px 20px;overflow:hidden;position:relative;background:var(--g);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.win img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.card:hover .win img{transform:scale(1.04)}
-.win::before{content:"";position:absolute;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--glow) 0%,var(--g) 70%);top:12%}
-.win:has(img)::before{display:none}
-.win .nm{position:relative;font:700 clamp(20px,2.1vw,28px)/1.05 Jost,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--n);text-align:center;padding:0 12px}
-.win .mk{position:absolute;bottom:18px;width:44px;opacity:.55;filter:brightness(0) invert(1)}
+.win{aspect-ratio:3/3.9;border-radius:999px 999px 20px 20px;overflow:hidden;position:relative;background:var(--g);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding-top:22px;margin-bottom:16px;color:var(--n)}
+.win .ring{position:relative;width:44%;aspect-ratio:1;border-radius:50%;border:1.5px solid currentColor;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px var(--g),0 0 0 7.5px color-mix(in srgb,currentColor 45%,transparent);transition:transform .35s}
+.win .ring svg{width:62%;height:62%}
+.card:hover .win .ring{transform:translateY(-4px) rotate(-4deg)}
+.win::before{content:"";position:absolute;width:86%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--glow) 0%,var(--g) 68%);top:14%}
+.win .nm{position:relative;font:700 clamp(15px,1.55vw,20px)/1.1 Jost,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--n);text-align:center;padding:0 12px}
 .tag{position:absolute;top:14px;left:50%;transform:translateX(-50%);font:600 11.5px Jost,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px;white-space:nowrap;z-index:1}
 .tag.now{background:var(--wa);color:#fff}.tag.soon{background:rgba(255,250,243,.92);color:var(--muted)}
 .card h3{font-size:23px;margin-bottom:2px}
@@ -143,7 +132,7 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
 .card .act.wa{color:var(--wa)}
 .win .nm{overflow-wrap:normal;word-break:normal}
 @media (max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:720px){.win .nm{font-size:clamp(14px,4.1vw,20px);letter-spacing:.03em}.card .act{font-size:14px}.card .pure{font-size:10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.card h3{font-size:19px}.range{padding:72px 0}}
+@media (max-width:720px){.win{gap:10px}.tag{font-size:9.5px;padding:5px 9px;top:22px;letter-spacing:.06em}.win .nm{font-size:clamp(12px,3.4vw,16px);letter-spacing:.03em}.card .act{font-size:14px}.card .pure{font-size:10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.card h3{font-size:19px}.range{padding:72px 0}}
 </style>
 <section class="range" id="range">
   <div class="wrap">
@@ -163,89 +152,89 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
     <div class="grid" id="grid">
       <!-- Nuts -->
       <article class="card" data-c="nuts">
-        <div class="win" style="--g:#a2643f"><span class="tag now">Available now</span><img src="walnut.jpg" alt="Nut-O-Holic Walnut" width="800" height="1161" loading="lazy"></div>
+        <div class="win" style="--g:#a2643f;--glow:#c88f5a;--n:#ffd397"><span class="tag now">Available now</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5c6 0 10 5 10 11s-4 11-10 11S6 22 6 16 10 5 16 5Z"/><path d="M16 5v22"/><path d="M11.5 9.5c2 1 2 3.2 0 4.3s-2 3.2 0 4.3 2 3.2 0 4.3"/><path d="M20.5 9.5c-2 1-2 3.2 0 4.3s2 3.2 0 4.3-2 3.2 0 4.3"/></svg></span><span class="nm">WALNUT</span></div>
         <h3>Walnut</h3><div class="cat">Nuts</div>
         <div class="pure">100% NATURAL • NO PRESERVATIVES • NO ADDITIVES • NO FLAVOURING</div>
         <a class="act wa" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20I%27d%20like%20to%20order%20Walnut." target="_blank" rel="noopener">Order on WhatsApp →</a>
       </article>
       <article class="card" data-c="nuts">
-        <div class="win" style="--g:#f09c44"><span class="tag now">Available now</span><img src="almond.jpg" alt="Nut-O-Holic Almond" width="800" height="1200" loading="lazy"></div>
+        <div class="win" style="--g:#f09c44;--glow:#f6c48a;--n:#7a3300"><span class="tag now">Available now</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4c5 5 8 10 8 15a8 8 0 0 1-16 0c0-5 3-10 8-15Z"/><path d="M15 9c-2 4-2.5 9-1 14"/><path d="M19 13c.6 2.5.6 5-.3 7.5"/></svg></span><span class="nm">ALMOND</span></div>
         <h3>Almond</h3><div class="cat">Nuts</div>
         <a class="act wa" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20I%27d%20like%20to%20order%20Almond." target="_blank" rel="noopener">Order on WhatsApp →</a>
       </article>
       <article class="card" data-c="nuts">
-        <div class="win" style="--g:#f9df4a;--glow:#fbeea0;--n:#6e5c05"><span class="tag soon">Coming soon</span><span class="nm">Cashew</span></div>
+        <div class="win" style="--g:#f9df4a;--glow:#fbeea0;--n:#6e5c05"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13c0-5 5-8 10-7 6 1 10 6 9 12-1 5-5 8-8 7-2-.6-2.4-2.6-1.4-4.4 1.2-2 1.6-4.4-.4-6.2-2.2-2-5.6-1.4-7 1-1 1.6-2.2 1.6-2.2-2.4Z"/><path d="M10 10c2-2 5-2.6 7.4-1.8"/></svg></span><span class="nm">CASHEW</span></div>
         <h3>Cashew</h3><div class="cat">Nuts</div>
         <a class="act" data-soon="Cashew" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Cashew%20is%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="nuts">
-        <div class="win" style="--g:#99c860;--glow:#cad644;--n:#25500a"><span class="tag soon">Coming soon</span><span class="nm">Pistachio</span></div>
+        <div class="win" style="--g:#99c860;--glow:#cad644;--n:#25500a"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="7" transform="rotate(-30 16 16)"/><path d="M9.5 18.5c3-5 8.5-8.5 13-8.5"/><path d="M11 19.8c3.6.6 8.6-2.4 11-6.6"/></svg></span><span class="nm">PISTACHIO</span></div>
         <h3>Pistachio</h3><div class="cat">Nuts</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Pistachio%20is%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
 
       <!-- Dry fruits -->
       <article class="card" data-c="dry">
-        <div class="win" style="--g:#b02d35;--glow:#cc642f;--n:#ffd2d6"><span class="tag soon">Coming soon</span><span class="nm">Raisins</span></div>
+        <div class="win" style="--g:#b02d35;--glow:#cc642f;--n:#ffd2d6"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12c0-3.2 2.4-5.4 5.4-5.2 3 .2 5.2 2.6 4.8 5.6-.3 3-2.8 5.4-5.6 5.2C7.8 17.4 6 15.2 6 12Z"/><path d="M15 21c0-3.2 2.6-5.4 5.6-5 3 .4 5.2 2.8 4.6 5.8-.4 2.8-3 5-5.8 4.6C16.8 26 15 24 15 21Z"/><path d="M8.6 11c1 1 2.4 1 3.4 0"/><path d="M18 20.4c1 1 2.4 1 3.4 0"/><path d="M14 18.4c.6.6 1.2.8 2 .6"/></svg></span><span class="nm">RAISINS</span></div>
         <h3>Raisins</h3><div class="cat">Dry fruits</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Raisins%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="dry">
-        <div class="win" style="--g:#3e2a3f;--glow:#6b4a6e;--n:#e2c4e8"><span class="tag soon">Coming soon</span><span class="nm">Black<br>Raisins</span></div>
+        <div class="win" style="--g:#3e2a3f;--glow:#6b4a6e;--n:#e2c4e8"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="3.4"/><circle cx="20" cy="13" r="3.4"/><circle cx="16" cy="19.5" r="3.4"/><circle cx="16" cy="26" r="2.6"/><path d="M16 9.6V5"/><path d="M16 6.4c1.6-2 4.4-2.2 6-.6"/></svg></span><span class="nm">BLACK RAISINS</span></div>
         <h3>Black Raisins</h3><div class="cat">Dry fruits</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Black%20Raisins%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="dry">
-        <div class="win" style="--g:#7a3a1e;--glow:#a85a32;--n:#f6c99a"><span class="tag soon">Coming soon</span><span class="nm">Dates</span></div>
+        <div class="win" style="--g:#7a3a1e;--glow:#a85a32;--n:#f6c99a"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.4 7.4c4-3.6 10-1 12.2 4.8 2.2 6 1 13-3.8 14.6-4.8 1.6-10-3.4-11.4-9.6-.8-4 .2-7.6 3-9.8Z"/><path d="M13 9.4c.8 4.6 2.8 9.6 6.2 13.6"/><path d="M11 15.6c1.2.4 2.2 1.4 2.6 2.6"/></svg></span><span class="nm">DATES</span></div>
         <h3>Dates</h3><div class="cat">Dry fruits</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Dates%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="dry">
-        <div class="win" style="--g:#8a4f6b;--glow:#b07a93;--n:#fbd7e5"><span class="tag soon">Coming soon</span><span class="nm">Figs<br>(Anjeer)</span></div>
+        <div class="win" style="--g:#8a4f6b;--glow:#b07a93;--n:#fbd7e5"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7.5c-2 0-3 2-4 4-3 3-6 6-6 9.5 0 4 4 6 10 6s10-2 10-6c0-3.5-3-6.5-6-9.5-1-2-2-4-4-4Z"/><path d="M16 7.5V4"/><path d="M16 5c1.6-1.4 3.6-1.4 5 0"/><path d="M12.5 20.5h.01M16 22.5h.01M19.5 20h.01M14 17.5h.01M18 17h.01"/></svg></span><span class="nm">FIGS<br>(ANJEER)</span></div>
         <h3>Figs (Anjeer)</h3><div class="cat">Dry fruits</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Figs%20(Anjeer)%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="dry">
-        <div class="win" style="--g:#c2703d;--glow:#df9a5f;--n:#fff0dc"><span class="tag soon">Coming soon</span><span class="nm">Mixed<br>Dry Fruits</span></div>
+        <div class="win" style="--g:#c2703d;--glow:#df9a5f;--n:#fff0dc"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5h23c0 6-5 10.5-11.5 10.5S4.5 22.5 4.5 16.5Z"/><path d="M8.5 16.5c-.6-3.6 1.6-6.4 4.4-6.4 1.6 2.4 1.2 5-.6 6.4"/><circle cx="17" cy="13.4" r="3"/><path d="M20.6 16.5c.6-2.6 2.6-4.4 5-4.4"/><path d="M11 21.5h10" stroke-dasharray=".1 3.4"/></svg></span><span class="nm">MIXED DRY FRUITS</span></div>
         <h3>Mixed Dry Fruits</h3><div class="cat">Dry fruits</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Mixed%20Dry%20Fruits%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
 
       <!-- Seeds -->
       <article class="card" data-c="seeds">
-        <div class="win" style="--g:#5d7a3a;--glow:#8aa45a;--n:#eef6c4"><span class="tag soon">Coming soon</span><span class="nm">Pumpkin<br>Seeds</span></div>
+        <div class="win" style="--g:#5d7a3a;--glow:#8aa45a;--n:#eef6c4"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4c5 4 7 9 7 13s-3 10-7 10-7-6-7-10 2-9 7-13Z"/><path d="M16 8c3.2 3 4.4 6 4.4 9s-2 6.6-4.4 7.4"/></svg></span><span class="nm">PUMPKIN SEEDS</span></div>
         <h3>Pumpkin Seeds</h3><div class="cat">Seeds</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Pumpkin%20Seeds%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="seeds">
-        <div class="win" style="--g:#d7a12b;--glow:#ecc65a;--n:#4a3104"><span class="tag soon">Coming soon</span><span class="nm">Sunflower<br>Seeds</span></div>
+        <div class="win" style="--g:#d7a12b;--glow:#ecc65a;--n:#4a3104"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4c4 3 7 9 7 14s-3 9-7 9-7-4-7-9 3-11 7-14Z"/><path d="M16 6v20"/><path d="M12.6 9.6 12 24"/><path d="M19.4 9.6 20 24"/></svg></span><span class="nm">SUNFLOWER SEEDS</span></div>
         <h3>Sunflower Seeds</h3><div class="cat">Seeds</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Sunflower%20Seeds%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="seeds">
-        <div class="win" style="--g:#4f4b47;--glow:#7b756e;--n:#f0e9de"><span class="tag soon">Coming soon</span><span class="nm">Chia<br>Seeds</span></div>
+        <div class="win" style="--g:#4f4b47;--glow:#7b756e;--n:#f0e9de"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18h22c0 5-5 9-11 9S5 23 5 18Z"/><path d="M10 13.5h.01M14 11h.01M18 13h.01M22 10.5h.01M12 7.5h.01M16 15h.01M20 6.5h.01M24 14h.01M8 9.5h.01"/></svg></span><span class="nm">CHIA SEEDS</span></div>
         <h3>Chia Seeds</h3><div class="cat">Seeds</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Chia%20Seeds%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="seeds">
-        <div class="win" style="--g:#9b6a3a;--glow:#c08e58;--n:#ffe6c2"><span class="tag soon">Coming soon</span><span class="nm">Flax<br>Seeds</span></div>
+        <div class="win" style="--g:#9b6a3a;--glow:#c08e58;--n:#ffe6c2"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13c2.6-4.6 7-6 8.4-4.6 1.4 1.4-.4 5.6-5 8.2-2.6 1.4-4.4.2-3.4-3.6Z"/><path d="M15.6 22c2.6-4.6 7-6 8.4-4.6 1.4 1.4-.4 5.6-5 8.2-2.6 1.4-4.4.2-3.4-3.6Z"/><path d="M19 5.4c2.8-1.6 5.6-1 6.2.4.6 1.4-1.2 3.6-4.2 4.6-2.2.8-3.4-.6-2-5Z"/></svg></span><span class="nm">FLAX SEEDS</span></div>
         <h3>Flax Seeds</h3><div class="cat">Seeds</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Flax%20Seeds%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="seeds">
-        <div class="win" style="--g:#6f7f45;--glow:#98a86a;--n:#f4f6d2"><span class="tag soon">Coming soon</span><span class="nm">Mixed<br>Seeds</span></div>
+        <div class="win" style="--g:#6f7f45;--glow:#98a86a;--n:#f4f6d2"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5c3.4 2.8 4.8 6.2 4.8 9s-2 6.8-4.8 6.8S6.2 17.6 6.2 14 7.6 7.8 11 5Z"/><path d="M22 10c2.8 2 4 5 4 7.6S24.4 23 22 23s-4-2.8-4-5.4S19.2 12 22 10Z"/><path d="M22 12v9"/><path d="M12 25h.01M16 23.6h.01M15 27.4h.01M19.4 26.6h.01"/></svg></span><span class="nm">MIXED SEEDS</span></div>
         <h3>Mixed Seeds</h3><div class="cat">Seeds</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Mixed%20Seeds%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
 
       <!-- Dried berries -->
       <article class="card" data-c="berries">
-        <div class="win" style="--g:#b42930;--glow:#d18875;--n:#ffd0d3"><span class="tag soon">Coming soon</span><span class="nm">Dried<br>Cranberries</span></div>
+        <div class="win" style="--g:#b42930;--glow:#d18875;--n:#ffd0d3"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="19" r="7.5"/><path d="M14 11.5c.2-3 2.2-5.6 5.6-6.8"/><path d="M19.6 4.7c3.2-.4 5.6 1.4 5.8 3.8-3.2 1.2-5.6.2-5.8-3.8Z"/><path d="M10.4 17.6a3.6 3.6 0 0 1 3.4-2.8"/></svg></span><span class="nm">DRIED CRANBERRIES</span></div>
         <h3>Dried Cranberries</h3><div class="cat">Dried berries</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Dried%20Cranberries%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
       <article class="card" data-c="berries">
-        <div class="win" style="--g:#2f387d;--glow:#857ea7;--n:#c9dcf6"><span class="tag soon">Coming soon</span><span class="nm">Dried<br>Blueberries</span></div>
+        <div class="win" style="--g:#2f387d;--glow:#857ea7;--n:#c9dcf6"><span class="tag soon">Coming soon</span><span class="ring"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="18" r="9"/><path d="M12.6 11.6 14.2 9l1.8 2.4L17.8 9l1.6 2.6"/><path d="M11.6 19.6a4.6 4.6 0 0 1 3-4"/></svg></span><span class="nm">DRIED BLUEBERRIES</span></div>
         <h3>Dried Blueberries</h3><div class="cat">Dried berries</div>
         <a class="act" href="https://wa.me/919923120499?text=Hi%20Nut-O-Holic!%20Please%20tell%20me%20when%20Dried%20Blueberries%20are%20available." target="_blank" rel="noopener">Notify me on WhatsApp →</a>
       </article>
@@ -257,10 +246,8 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
 .story{padding:104px 0}
 .story .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
 .story-art{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto}
-.story-art .ring{position:absolute;inset:0;border-radius:50%;background:var(--terracotta);display:flex;align-items:center;justify-content:center}
+.story-art .ring{position:absolute;inset:7%;border-radius:50%;background:var(--terracotta);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px var(--cream),0 0 0 14px rgba(158,65,51,.35)}
 .story-art .ring img{width:52%;filter:brightness(0) invert(1)}
-.story-art .leaf{position:absolute;bottom:-6%;right:-4%;width:40%;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;border:7px solid var(--cream)}
-.story-art .leaf img{width:100%;height:100%;object-fit:cover}
 .story p{font-size:19px;color:#4a3d35;margin-bottom:18px;max-width:34em}
 .story .real{font-family:Fraunces,serif;font-size:clamp(24px,2.6vw,32px);font-weight:600;color:var(--terracotta);line-height:1.25;margin-top:26px}
 @media (max-width:900px){.story .wrap{grid-template-columns:1fr;gap:48px}.story-art{max-width:340px}.story{padding:80px 0}}
@@ -269,7 +256,6 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;let
   <div class="wrap">
     <div class="story-art" aria-hidden="true">
       <div class="ring"><img src="mark.svg" alt=""></div>
-      <div class="leaf"><img src="almond.jpg" alt="" loading="lazy"></div>
     </div>
     <div>
       <div class="eyebrow">Our story</div>
